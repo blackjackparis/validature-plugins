@@ -17,14 +17,16 @@ and the assistant asks for your confirmation before sending anything.
 
 Then run `/mcp` and sign in to Validature when prompted.
 
-The plugin bundles the MCP server and two skills:
+The [Claude plugin](validature/README.md) bundles the remote MCP server and three skills.
+
+- `get-started` helps a new user create a Validature account.
 
 - `send-for-signature`: pick a template, fill in the recipients, confirm, send.
 - `follow-signatures`: status of your requests, who still has to sign, reminders, signed documents.
 
 ## ChatGPT and Codex
 
-`openai/validature/` contains the same plugin in the Agent Plugins format.
+`openai/validature/` contains the OpenAI package in the Agent Plugins format.
 
 ## Requirements
 

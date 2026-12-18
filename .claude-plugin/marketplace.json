@@ -1,7 +1,7 @@
 {
   "name": "validature",
   "owner": {
-    "name": "Validature",
+    "name": "VALIDATURE",
     "email": "contact@validature.com"
   },
   "metadata": {
@@ -11,8 +11,8 @@
     {
       "name": "validature",
       "source": "./validature",
-      "description": "Envoyer des documents à signer depuis vos modèles Validature, suivre les signatures et relancer, depuis Claude.",
-      "version": "1.0.0",
+      "description": "Préparer un brouillon, envoyer une demande après confirmation, suivre les destinataires et récupérer les documents signés.",
+      "version": "1.2.0",
       "category": "productivity"
     }
   ]

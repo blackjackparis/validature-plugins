@@ -1,13 +1,13 @@
 {
   "name": "validature",
-  "version": "1.0.0",
-  "description": "Electronic signature from Claude: send documents from your Validature templates, follow who signed and send reminders. Hosted in France, eIDAS.",
+  "version": "1.2.0",
+  "description": "Prepare and send signature requests, check who has signed, and follow up with recipients from Claude.",
   "author": {
-    "name": "Validature",
+    "name": "VALIDATURE",
     "email": "contact@validature.com",
-    "url": "https://validature.app"
+    "url": "https://validature.com/"
   },
-  "homepage": "https://validature.app/settings/integrations",
+  "homepage": "https://validature.com/en/integrations/#mcp",
   "license": "MIT",
   "keywords": [
     "signature",
@@ -15,5 +15,7 @@
     "eidas",
     "contracts",
     "mcp"
-  ]
+  ],
+  "repository": "https://github.com/blackjackparis/validature-plugins",
+  "privacyPolicyUrl": "https://validature.com/en/privacy/"
 }
